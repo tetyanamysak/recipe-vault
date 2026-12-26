@@ -1,0 +1,14 @@
+[
+  {
+    "id": "demo-borscht",
+    "name": "Ukrainian Borscht",
+    "ingredients": "Beets, Cabbage, Potatoes, Carrot, Onion, Tomato paste, Garlic",
+    "instructions": "1. Simmer the potatoes in broth. 2. Saute the beets, carrot and onion with tomato paste. 3. Add the vegetables and cabbage to the pot. 4. Finish with garlic and let it rest."
+  },
+  {
+    "id": "demo-pancakes",
+    "name": "Fluffy Pancakes",
+    "ingredients": "Flour, Milk, Egg, Sugar, Baking powder, Butter",
+    "instructions": "1. Mix the dry ingredients. 2. Add milk, egg and melted butter. 3. Cook on a greased pan until golden on both sides."
+  }
+]

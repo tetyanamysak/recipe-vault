@@ -41,7 +41,7 @@ function saveRecipes(recipes) {
 
 async function main() {
   const app = express();
-  const PORT = 3033;
+  const PORT = process.env.PORT || 3033;
 
   app.use(express.static("public"));
   app.use(bodyParser.urlencoded({ extended: true }));
