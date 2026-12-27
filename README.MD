@@ -4,6 +4,10 @@ RecipeVault is a full-stack digital culinary archive designed to help users docu
 
 ---
 
+**Live demo:** https://recipe-vault-todp.onrender.com/
+
+The demo may take a minute to wake up.
+
 ## Screenshots
 
 - Homepage With Recipes
